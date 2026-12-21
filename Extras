@@ -1,0 +1,54 @@
+Friends of HWLS
+
+In partner with us: 
+
+ <!-- FRIEND OF HWLS -->
+    <div class="pwu-friend">
+      <div class="pwu-friend-left">
+        <p class="section-label"><span></span>One-Time Gift</p>
+        <h3 class="pwu-friend-title">Friend of HWLS</h3>
+        <p class="pwu-friend-desc">A one-time contribution of $500 or more. Every gift directly supports HWLS programming, events, and community initiatives.</p>
+      </div>
+      <div class="pwu-friend-right">
+        <div class="pwu-friend-amount">$500+</div>
+        <a href="https://www.zeffy.com/en-US/donation-form/donate-to-hwls" class="pwu-btn pwu-friend-btn">Make a Gift</a>
+      </div>
+    </div>
+
+
+In our sponsors: 
+
+<!-- FRIENDS OF HWLS -->
+    <div class="sp-tier">
+      <div class="sp-tier-header">
+        <div class="sp-tier-label">One-Time Contribution · $500+</div>
+        <h2 class="sp-tier-name">Friends of HWLS</h2>
+        <div class="sp-tier-rule"></div>
+      </div>
+      <div class="sp-friends-desc">
+        <p>The Friends of HWLS program welcomes one-time contributions of $500 or more from individuals, small businesses, and community supporters who believe in our mission.</p>
+        <p class="sp-friends-quote">Every friend who steps forward in our founding year becomes part of the HWLS story.</p>
+      </div>
+      <div class="sp-slot-grid sp-slot-grid-5">
+        <a href="partnerwithus.html" class="sp-slot sp-slot-friend">
+          <div class="sp-slot-text">Become a Friend</div>
+        </a>
+        <a href="partnerwithus.html" class="sp-slot sp-slot-friend">
+          <div class="sp-slot-text">Become a Friend</div>
+        </a>
+        <a href="partnerwithus.html" class="sp-slot sp-slot-friend">
+          <div class="sp-slot-text">Become a Friend</div>
+        </a>
+        <a href="partnerwithus.html" class="sp-slot sp-slot-friend">
+          <div class="sp-slot-text">Become a Friend</div>
+        </a>
+        <a href="partnerwithus.html" class="sp-slot sp-slot-friend">
+          <div class="sp-slot-text">Become a Friend</div>
+        </a>
+      </div>
+      <p class="sp-tier-note">Be among the first to show up for HWLS.</p>
+    </div>
+
+
+
+    
